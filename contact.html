@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — Cathy M. Dela Cruz</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.2/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.2/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light fixed-top">
+  <a class="navbar-brand" href="index.html">Cathy Dela Cruz</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="mainNav">
+    <ul class="navbar-nav mx-auto">
+      <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+      <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+      <li class="nav-item active"><a class="nav-link" href="contact.html">Contact <span class="sr-only">(current)</span></a></li>
+    </ul>
+    <a href="contact.html" class="btn-hireme ml-lg-3">Hire Me</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <p class="eyebrow">Let's Connect</p>
+    <h1>Start the conversation —<br/>I'm ready to work.</h1>
+    <p>Whether you want to schedule an interview, ask about availability, or simply say hello — Cathy would love to hear from you.</p>
+  </div>
+</div>
+
+<section class="contact-section">
+  <div class="container">
+    <div class="row">
+
+      <!-- FORM -->
+      <div class="col-lg-7 mb-5 mb-lg-0">
+        <h2 class="sec-head">Send a message</h2>
+        <p class="sec-sub">Fill out the form and Cathy will respond within 24 hours.</p>
+        <form id="contactForm" onsubmit="submitForm(event)">
+          <div class="form-row">
+            <div class="form-group col-md-6">
+              <label class="form-label">Your Name</label>
+              <input type="text" class="form-control" placeholder="Cathy Dela Cruz" required/>
+            </div>
+            <div class="form-group col-md-6">
+              <label class="form-label">Company</label>
+              <input type="text" class="form-control" placeholder="Your Company"/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-control" placeholder="cathy@company.com" required/>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Subject</label>
+            <select class="form-control">
+              <option value=""></option>
+              <option>Job Opportunity — Virtual Administrative Assistant</option>
+              <option>Schedule an Interview</option>
+              <option>Request More Information</option>
+              <option>General Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" placeholder="Tell me about the role, your company, or what kind of support you need."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Message</button>
+        </form>
+        <div class="success-box" id="successBox">
+          ✅ &nbsp;Thank you for reaching out! Cathy will get back to you within 24 hours.
+        </div>
+      </div>
+
+      <!-- INFO -->
+      <div class="col-lg-5 pl-lg-4">
+        <div class="info-card">
+          <h6>Contact Details</h6>
+          <div class="c-row"><span class="c-icon">📧</span><div><div class="c-lbl">Email</div><div class="c-val"><a href="mailto:cathy@email.com">cathy@email.com</a></div></div></div>
+          <div class="c-row"><span class="c-icon">📱</span><div><div class="c-lbl">Mobile / WhatsApp</div><div class="c-val">+63 9XX XXX XXXX</div></div></div>
+          <div class="c-row"><span class="c-icon">📍</span><div><div class="c-lbl">Location</div><div class="c-val">Cavite, Philippines</div></div></div>
+          <div class="c-row"><span class="c-icon">💼</span><div><div class="c-lbl">LinkedIn</div><div class="c-val"><a href="#">linkedin.com/in/cathydelacruz</a></div></div></div>
+        </div>
+
+        <div class="avail-card">
+          <h6>Availability</h6>
+          <div class="avail-row"><span class="avail-lbl">Status</span><span class="badge-open">● Available Now</span></div>
+          <div class="avail-row"><span class="avail-lbl">Work Type</span><span class="avail-val">Full-time Remote</span></div>
+          <div class="avail-row"><span class="avail-lbl">Time Zone</span><span class="avail-val">PHT (UTC+8)</span></div>
+          <div class="avail-row"><span class="avail-lbl">EST Flexible?</span><span class="avail-val">Yes</span></div>
+          <div class="avail-row"><span class="avail-lbl">Start Date</span><span class="avail-val">Immediately</span></div>
+          <div class="avail-row"><span class="avail-lbl">Response Time</span><span class="avail-val">Within 24 hrs</span></div>
+        </div>
+
+        <div class="info-card">
+          <h6>What I Can Help With</h6>
+          <div style="display:flex;flex-wrap:wrap;gap:.4rem;">
+            <span style="background:var(--white);border:1px solid var(--border);color:var(--dark);padding:.25rem .7rem;border-radius:4px;font-size:.78rem;">📧 Email Management</span>
+            <span style="background:var(--white);border:1px solid var(--border);color:var(--dark);padding:.25rem .7rem;border-radius:4px;font-size:.78rem;">📅 Scheduling</span>
+            <span style="background:var(--white);border:1px solid var(--border);color:var(--dark);padding:.25rem .7rem;border-radius:4px;font-size:.78rem;">📊 Data Entry</span>
+            <span style="background:var(--white);border:1px solid var(--border);color:var(--dark);padding:.25rem .7rem;border-radius:4px;font-size:.78rem;">📁 File Organization</span>
+            <span style="background:var(--white);border:1px solid var(--border);color:var(--dark);padding:.25rem .7rem;border-radius:4px;font-size:.78rem;">🤝 Client Support</span>
+            <span style="background:var(--white);border:1px solid var(--border);color:var(--dark);padding:.25rem .7rem;border-radius:4px;font-size:.78rem;">📝 Report Drafting</span>
+            <span style="background:var(--white);border:1px solid var(--border);color:var(--dark);padding:.25rem .7rem;border-radius:4px;font-size:.78rem;">🔍 Research</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="steps-section">
+  <div class="container">
+    <div class="row mb-4">
+      <div class="col-lg-6">
+        <p class="eyebrow">Next Steps</p>
+        <h2 style="font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--black);">What happens after you reach out?</h2>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-md-4">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h5>You Send a Message</h5>
+          <p>Use the form, email, or LinkedIn. Tell me about the role and your needs.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h5>Cathy Responds</h5>
+          <p>Within 24 hours, Cathy will reply with a professional message and her availability.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h5>Discovery Call</h5>
+          <p>A short 15–30 minute call to align on expectations and confirm it's a great fit.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-inner">
+      <span style="font-size:.85rem;color:var(--lite);">Cathy M. Dela Cruz &mdash; Virtual Administrative Assistant</span>
+      <div class="foot-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function submitForm(e) {
+    e.preventDefault();
+    document.getElementById('successBox').style.display = 'block';
+    e.target.reset();
+  }
+</script>
+</body>
+</html>
